@@ -1,0 +1,106 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f9ff;
+}
+
+
+header{
+    background:#003c8f;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    margin-bottom:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+nav button{
+    background:white;
+    color:#003c8f;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+nav button:hover{
+    background:#d7e8ff;
+}
+
+.pagina{
+    display:none;
+    padding:40px;
+}
+
+.ativa{
+    display:block;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.card{
+    background:white;
+    border:2px solid #0055cc;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#003c8f;
+    color:white;
+}
+
+th,td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#eef5ff;
+}
+
+.contato{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    border-left:6px solid #003c8f;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#003c8f;
+}
+.logo{
+    width: 120px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
